@@ -1,6 +1,6 @@
 = 부트 스프링 부트(Boot Spring Boot)!
 honeymon, <ihoneymon@gmail.com>
-v0.0.1, 2018/02/28
+v1.0.0, 2018/03/01
 
 :spring: 스프링
 :boot: 부트
@@ -9,7 +9,7 @@ v0.0.1, 2018/02/28
 
 안녕하세요, 허니몬(honeymon) 입니다.
 
-{sb} 2.0 버전 정식출시일이 점점 다가오고 있습니다. 02/27 ``spring-boot.2.0.0.RC2``가 배포되었습니다.
+{sb} 2.0 버전이 link:https://spring.io/blog/2018/03/01/spring-boot-2-0-goes-ga[2018/03/01 정식출시]되었습니다.
 
 == 1.5.X vs 2.X
 1.5.X 와 2.X 의 차이는 크게는 스프링 프레임워크 4.X 과 스프링 프레임워크 5.X 사용의 차이라고 보시면 됩니다.
