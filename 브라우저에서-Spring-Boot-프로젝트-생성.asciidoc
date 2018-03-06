@@ -5,7 +5,8 @@ http://start.spring.io/starter.zip?name=boot-spring-boot&groupId=io.honeymon.boo
 
 위의 링크를 복사해서 브라우저 주소창에 입력하면 바로 `boot-spring-boot.zip` 파일을 내려받는다.
 
-URL에 정의한 파리미터를 하나씩 살펴보면 프로젝트의 성격을 살펴볼 수 있다.
+URL에 정의한 파리미터를 하나씩 살펴보면 프로젝트의 성격을 살펴볼 수 있다:
+
 * ``name=boot-spring-boot``:: 프로젝트명
 * ``groupId=io.honeymon.boot``:: 프로젝트 그룹ID
 * ``artifactId=boot-spring-boot``:: 프로젝트 아티팩트(식별)ID
