@@ -1,4 +1,4 @@
-짧은URL: [https://goo.gl/Y66gfC](https://goo.gl/Y66gfC)
+짧은URL: link:https://goo.gl/Y66gfC[https://goo.gl/Y66gfC]
 
 [source]
 ----
