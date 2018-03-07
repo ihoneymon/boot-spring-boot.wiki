@@ -1,6 +1,6 @@
 == 연락처
 * 이름 : 김지헌
-* 별명 : 허니몬(honeymon.io)
+* 별명 : 허니몬(honeymon)
 * 사이트: link:http://honeymon.io[]
 * 블로그 : link:http://honeymon.io[] / link:http://ihoney.pe.kr[] / link:http://java.ihoney.pe.kr[]
 * 트위터 : link:https://twitter.com/ihoneymon[@ihoneymon]
