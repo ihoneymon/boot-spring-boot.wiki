@@ -96,7 +96,6 @@ try {
     // 특정조건의 예외가 발생하면 애플리케이션을 안전하게 종료시킬 수도 있겠다.
     // 
     SpringApplication.exit(applicationContext, exitCodeGenerator);
-    // SpringApplication.exit(applicationContext, () -> 810301); // <1>
 }
 ----
 
@@ -109,7 +108,7 @@ class GlobalControllerExceptionHandler {
     @ExceptionHandler(WannabeException.class)
     public void handleConflict(WannabeException we) {
         // todo we
-        SpringApplication.exit(applicationContext, exitCodeGenerator);
+        SpringApplication.exit(applicationContext, () -> 810301);
     }
 }
 ----
