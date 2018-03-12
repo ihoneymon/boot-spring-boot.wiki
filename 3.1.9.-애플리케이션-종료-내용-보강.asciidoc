@@ -1,0 +1,15 @@
+= 3.1.9. 애플리케이션 종료 내용 보강
+honeymon, <ihoneymon@gmail.com>
+v0.0.1, 2018/03/12
+
+[source,java]
+----
+@FunctionalInterface
+public interface ExitCodeGenerator {
+    /**
+     * Returns the exit code that should be returned from the application.
+     * @return the exit code.
+     */
+    int getExitCode();
+}
+----
