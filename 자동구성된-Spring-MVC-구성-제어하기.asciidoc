@@ -3,12 +3,12 @@ honeymon, <ihoneymon@gmail.com>
 v0.0.1, 2018/03/13
 
 :spring: 스프링
-:conf:
+:conf: 구성
 :auto-config: 자동{conf}
 
 == {auto-config}된 {spring} MVC {conf} 조작하기
 
-{auto-config}된 {spring} MVC {conf}을 큰 변경없이 추가적인 조작을 가하려면 다음과 같은 형태로 {conf}한다.
+{auto-config}된 {spring} MVC {conf}을 큰 변경없이 추가적인 조작하려면 다음과 같은 형태로 {conf}한다.
 
 [source,java]
 ----
