@@ -1,4 +1,4 @@
-= {auto-config}된 스프링 MVC 구성 제어하기
+= 자동구성된 스프링 MVC 구성 제어하기
 honeymon, <ihoneymon@gmail.com>
 v0.0.1, 2018/03/13
 
