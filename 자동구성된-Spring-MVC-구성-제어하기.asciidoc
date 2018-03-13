@@ -4,7 +4,7 @@ v0.0.1, 2018/03/13
 
 :spring: 스프링
 :conf:
-:auto-config: 자동{config}
+:auto-config: 자동{conf}
 
 == {auto-config}된 {spring} MVC {conf} 조작하기
 
