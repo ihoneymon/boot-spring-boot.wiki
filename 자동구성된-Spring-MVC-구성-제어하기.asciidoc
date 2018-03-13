@@ -32,7 +32,7 @@ public class WebMvcConfig implements WebMvcConfigurer, WebMvcRegistrations {    
 {auto-config}된 {spring} MVC {conf}을 개발자가 완벽히 제어하는 방법은 다음과 같다. 
 
 . ``@Configuration`` 과 ``@EnableWebMvc``를 함께 선언
-
++
 [source,java]
 ----
 @Configuration
@@ -40,13 +40,14 @@ public class WebMvcConfig implements WebMvcConfigurer, WebMvcRegistrations {    
 public class WebMvcConfig {}
 ----
 
++
 [NOTE]
 ====
 ``@EnableWebMvc``를 선언하면  ``WebMvcConfigurationSupport``에서 {conf}한 {spring} MVC {conf}을 불러온다.
 ====
 
 . ``@Configuration`` 과 ``@EnableWebMvc``를 함께 선언한 클래스가 ``WebMvcConfigurer`` 인터페이스 구현
-
++
 [source,java]
 ----
 @Configuration
@@ -63,11 +64,11 @@ public class WebMvcConfig implements WebMvcConfigurer {
     }
 }
 ----
-
++
 위처럼 선언하면 ``WebMvcConfigurationSupport``에서 {auto-config}한 {spring} MVC {conf}에 ``Formatter``, ``MessageConverter`` 등을 추가적으로 등록할 수 있다.
 
 . ``@EnableWebMvc`` 없이 {spring} MVC {conf}을 변경하는 방법
-
++
 [source,java]
 ----
 @Configuration
