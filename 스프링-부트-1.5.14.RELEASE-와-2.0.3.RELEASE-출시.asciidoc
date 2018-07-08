@@ -3,7 +3,7 @@ v0.0.1, 2018/06/15
 
 [IMPORTANT]
 ====
-**1.16.22 에서 컴파일 에러있음** 그러니 1.18.0 버전을 사용하라.
+**1.16.22 에서 컴파일 에러있음** 그러니 [red]#**1.18.0**# 버전을 사용하라.
 ====
 
 * link:https://spring.io/blog/2018/06/14/spring-boot-1-5-14-available-now[Spring Boot 1.5.14 available now]
