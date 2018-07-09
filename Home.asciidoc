@@ -30,6 +30,19 @@ v1.0.0, 2018/03/01
 |5.X
 |====
 
+== 스프링 프레임워크 변경: 4.x -> 5.x
+* 스프링 5.X가 되면서 **자바 8** 부터 지원하기 시작
+** 인터페이스에서 **default 메서드**를 활용하여 어댑터 클래스 제거됨
+* JDK 사용버전에 따라 사용해야하는 스프링 부트 달라짐
+** JDK 8까지: 스프링 부트 1.5.X
+** JDK 8부터: 스프링 부트 2.X
+*** 추후에도 지속적으로 업그레이드를 따라가려면 JDK 8 이상 사용하길 권합니다.
+
+== 스프링 데이터(Spring Data): 1.9 -> 2.0
+* link:https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html[CrudRepository] 가 변경됨
+** ``findOne`` 에서 ``Optional<E> findById(ID id)`` 으로 변경됨
+** 아마도 가장 큰 변화로 느껴질겁니다.
+
 == 참고
 * link:https://spring.io/blog/2018/03/01/spring-boot-2-0-goes-ga[]
 * link:https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0-Migration-Guide[Spring Boot 2.0 Migration]
