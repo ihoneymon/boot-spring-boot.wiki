@@ -1,6 +1,13 @@
-작성예정
+스프링 부트는 기본적으로 **실행가능한 Jar(Executable jar)**로 애플리케이션을 배포할 것이라는 가정을 하고 구성되어 있다. 자기수복적인 애플리케이션을 위한 전제조건으로 별도의 WAS에 배포될 것이 아니래 애플리케이션 배포본 안에 컨테이너를 내장하는 방식을 적용했다.
+
+애플리케이션을 빌드하게 되면 뚱뚱한 jar(Fat jar)가 되어 실행에 필요한 컨테이너 및 라이브러리를 포함하고 있는 형태가 된다.
+
+우리가 흔하게 접하는 자바 애플리케이션의 패키지 유형은 jar와 war(earwar)가 있다.
+
+== `JAR`(Java ARchives)
 
 
-== `JAR`
+== `WAR`(Web application ARchives)
 
-== `WAR`
+== 참고
+* link:https://docs.oracle.com/javaee/6/tutorial/doc/bnaby.html[Packaging Applications]
