@@ -9,6 +9,11 @@ v1.0.1, 2018/03/01
 
 [IMPORTANT]
 ====
+* link:http://bit.ly/2KsJ14G[Boot Spring Boot 정오표(http://bit.ly/2KsJ14G)]
+====
+
+[IMPORTANT]
+====
 출판사와 협의하에 link:https://github.com/ihoneymon/boot-spring-boot/wiki/%EC%B0%BE%EC%95%84%EB%B3%B4%EA%B8%B0(Book-Index)[찾아보기(Book Index)]는 위키를 통해 제공하기로 했습니다.
 ====
 
