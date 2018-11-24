@@ -1,23 +1,15 @@
-= Spring Boot 2.1.0.RELEASE 관련 내용
-honeymon, ihoneymon@gmail.com
-v0.0.1, 2018-11-24
-
-:스: 스프링
-:스프: 스프링 프레임워크
-:스부: 스프링 부트
-
-{스부} 2.1.0.RELEASE 에서는 {스부} 5.1.0.RELEASE 가 포함되어있다. 5.1.0 버전은 이전 5.0.X 와 조금 더 달라졌다. 그래서 {스부} 2.1.0.RELEASE 를 적용하려 한다면 고려할 사항이 있으니 가이드를 살펴보자.
+스프링 부트 2.1.0.RELEASE 에서는 스프링 부트 5.1.0.RELEASE 가 포함되어있다. 5.1.0 버전은 이전 5.0.X 와 조금 더 달라졌다. 그래서 스프링 부트 2.1.0.RELEASE 를 적용하려 한다면 고려할 사항이 있으니 가이드를 살펴보자.
 
 == 요약
-* {스부} 2.1.0.RELEASE 는 {스프} 5.1.0.RELEASE 포함
-** {스프} 5.1.0.RELEASE
+* 스프링 부트 2.1.0.RELEASE 는 스프링 프레임워크 5.1.0.RELEASE 포함
+** 스프링 프레임워크 5.1.0.RELEASE
 *** Java EE 8 지원 -> 라이브러리 버전 하한선 상승
 *** 중첩 구성 클래스 탐색방식 변경
-*** {스부} 스프링빈 중복 생성정책 변경
-** {스부} 2.1.0.RELEASE
+*** 스프링 부트 스프링빈 중복 생성정책 변경
+** 스프링 부트 2.1.0.RELEASE
 *** 스프링빈 중복 허용여부 `spring.main.allow-bean-definition-overriding` 속성 제공
 
-== {스프} 변경사항
+== 스프링 프레임워크 변경사항
 보다 자세한 사항은 아래 링크를 참고하자:
 
 * link:https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x[]
@@ -36,11 +28,11 @@ v0.0.1, 2018-11-24
 
 [IMPORTANT]
 ====
-**{스프} 5.1.0 은 빈을 등록하는 과정에서 발생하는 오버헤드(지연)를 발생시키는 요소들을 강제로 배제시키는 정책**이 적용되었다. 
+**스프링 프레임워크 5.1.0 은 빈을 등록하는 과정에서 발생하는 오버헤드(지연)를 발생시키는 요소들을 강제로 배제시키는 정책**이 적용되었다. 
 
 * link:https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-5.x#nested-configuration-class-detection[중첩 구성클래스 탐색(Nested Configuration Class Detection)]
 ====
-타입(Type) 수준에 선언된 ``@Component`` 혹은 ``@Configuration`` 만 컴포넌트 스캔으로 탐색한다. {스프} 5.1.0 부터는 아래처럼 작성한 구성 클래스는 ``@Import({BaseConfig.class})`` 를 호출해도 탐색되지 않는다.
+타입(Type) 수준에 선언된 ``@Component`` 혹은 ``@Configuration`` 만 컴포넌트 스캔으로 탐색한다. 스프링 프레임워크 5.1.0 부터는 아래처럼 작성한 구성 클래스는 ``@Import({BaseConfig.class})`` 를 호출해도 탐색되지 않는다.
 
 [source,java]
 ----
@@ -67,7 +59,7 @@ public class BaseConfig {
 
 위와 같은 형태로 정의한 일반 클래스 안에 구성 클래스를 탐색하는 정책이 변경되었다. 
 
-{스프} 5.1.0 전에는 다음과 같이 선언해도 `BaseConfig.StubConfig` 와 `BaseConfig.ImplConfig` 를 탐색했지만 {스프} 5.1.0 이후에는 적용되지 않는다.
+스프링 프레임워크 5.1.0 전에는 다음과 같이 선언해도 `BaseConfig.StubConfig` 와 `BaseConfig.ImplConfig` 를 탐색했지만 스프링 프레임워크 5.1.0 이후에는 적용되지 않는다.
 
 [source,java]
 ----
@@ -97,8 +89,8 @@ public class AppConfig {
 }
 ----
 
-== {스부}
-{스부} 2.1.0 에서는 스프링빈이 개발자 모르게 덮어쓰이는 상황을 피할 수 있도록 `spring.main.allow-bean-definition-overriding` 조건을 추가하고 이 속성을 `false` 로 정의하여 비활성화시킨다.
+== 스프링 부트
+스프링 부트 2.1.0 에서는 스프링빈이 개발자 모르게 덮어쓰이는 상황을 피할 수 있도록 `spring.main.allow-bean-definition-overriding` 조건을 추가하고 이 속성을 `false` 로 정의하여 비활성화시킨다.
 
 * link:https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.1-Release-Notes#bean-overriding[스프링빈 덮어쓰기]
 
