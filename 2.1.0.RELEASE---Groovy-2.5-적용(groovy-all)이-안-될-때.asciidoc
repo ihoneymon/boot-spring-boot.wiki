@@ -1,4 +1,3 @@
-= [spring-boot] 2.1.0 - Groovy 2.5 적용(groovy-all)이 안 될 때
 honeymon, ihoneymon@gmail.com
 v0.0.1, 2018-12-03
 
