@@ -1,3 +1,4 @@
+= [spring-boot] 2.X bootJar.enable=false
 honeymon, <ihoneymon@gmail.com>
 v0.0.1, 2018/07/02
 

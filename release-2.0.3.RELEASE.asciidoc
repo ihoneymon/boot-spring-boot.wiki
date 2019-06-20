@@ -1,13 +1,14 @@
+= 스프링 부트 2.0.3 그리고 1.5.14 출시
 honeymon, <ihoneymon@gmail.com>
 v0.0.1, 2018/06/15
 
-* link:https://spring.io/blog/2018/06/14/spring-boot-1-5-14-available-now[Spring Boot 1.5.14 available now]
-* link:https://spring.io/blog/2018/06/14/spring-boot-2-0-3-available-now[Spring Boot 2.0.3 available now]
-
 [IMPORTANT]
 ====
-롬복을 사용한다면, 1.18.0 을 사용하라.
+**1.16.22 에서 컴파일 에러있음** 그러니 [red]#**1.18.2**# 버전을 사용하라.
 ====
+
+* link:https://spring.io/blog/2018/06/14/spring-boot-1-5-14-available-now[Spring Boot 1.5.14 available now]
+* link:https://spring.io/blog/2018/06/14/spring-boot-2-0-3-available-now[Spring Boot 2.0.3 available now]
 
 지난 2018/06/14 스프링 부트 1.5 와 2.0 새로운 버전이 출시되었다. 기존에 있던 결함을 수정하고 의존성 라이브러리들을 업데이트 하는 수준이었다.
 

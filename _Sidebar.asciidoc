@@ -1,0 +1,32 @@
+////
+구성변경
+* 출시: release- 로 시작
+* 빌드: build- 로 시작
+* 코드: code- 로 시작
+* 배포: destribution- 로 시작
+* 기타등등: etc- 로 시작 
+* 문제해결: troubl- 로 시작
+////
+
+== 출시
+* link:./release-2.2.0.RELEASE.asciidoc[Spring Boot 2.2.0.RELEASE(작성예정)]
+** link:./release-2.2.0.RELEASE-spoiler.asciidoc[Spring Boot 2.2.0.RELEASE 미리보기]
+* link:./release-2.1.0.RELEASE.asciidoc[Spring Boot 2.1.0.RELEASE]
+* link:./release-2.0.3.RELEASE.asciidoc[Spring Boot 2.0.3.RELEASE and 1.5.14.RELEASE]
+
+== 빌드(Build)
+* link:./build-multi-module-guide.asciidoc[스프링 부트 멀티모듈 구성 가이드]
+* link:./build-spring-initliazer.asciidoc[Spring Initlizr(start.spring.io)]
+
+== 코드(Code)
+* link:code-application-exit.asciidoc[``ExitCodeGenerator``에 관한 이야기]
+* link:code-spring-webmvc-autoconfigure.asciidoc[자동구성된 스프링 MVC 구성 제어하기]
+
+== 배포(Distribution)
+* link:./distribution-packaging-jar-trouble.asciidoc[스프링 부트 2.x `bootJar=false` 설정 그 후 문제해결]
+
+== 기타등등
+* link:./etc-book-index.asciidoc['부트 스프링 부트' 인덱스]
+
+== 문제해결
+* link:./trouble-2.1.0.RELEASE-trouble-groovy-all.asciidoc[스프링 부트 2.1.0 이후 그루비 2.5 적용(groovy-all) 미지원]
