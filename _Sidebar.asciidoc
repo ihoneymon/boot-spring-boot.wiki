@@ -9,6 +9,7 @@
 ////
 
 == 출시
+* link:./release-2.X-developer-guide.asciidoc[스프링 부트 2.x 여행을 준비하는 개발자를 위한 안내서]
 * link:./release-2.2.0.RELEASE.asciidoc[Spring Boot 2.2.0.RELEASE(작성예정)]
 ** link:./release-2.2.0.RELEASE-spoiler.asciidoc[Spring Boot 2.2.0.RELEASE 미리보기]
 * link:./release-2.1.0.RELEASE.asciidoc[Spring Boot 2.1.0.RELEASE]
